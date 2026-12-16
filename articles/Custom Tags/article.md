@@ -1,6 +1,8 @@
 <style>
 	code { background-color: lavender; color: maroon; }
+	table { margin-left: auto; margin-right: auto; background-color: ghostwhite; }
 	th { text-indent: 20px; }
+	td { text-indent: 20px; }
 </style>
 
 # Custom Tags
@@ -32,6 +34,8 @@ Filing tags.
 | `cycle`    | Multi-card cycles, even if incomplete.   | `horizontal-chants`; `vertical-UND-minotaurs` |
 | `mechanic` | Designer of featured custom mechanics.   | `holmishire`; `herziquerzi`                   |
 | `giftee`   | The user for which a card was designed.  | `flaredirector`; `cool_beens`                 |
+
+---
 
 ##The Big Three {#big3}
 

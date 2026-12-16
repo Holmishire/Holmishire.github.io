@@ -1,3 +1,7 @@
+<style>
+	code { background-color: whitesmoke; color: maroon; }
+</style>
+
 # Custom Tags
 
 Mechanic tags.

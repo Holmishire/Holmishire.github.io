@@ -1,0 +1,241 @@
+<html>
+<head>
+    <title>CUSTOM TAGS</title>
+    <link rel="icon" type="image/x-icon" href="../../img/articles.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../resources/mana.css">
+    <link rel="stylesheet" href="../../resources/header.css">
+    <link rel="stylesheet" href="../../resources/card-text.css">
+</head>
+<script title="root">
+    const rootPath = "../..";
+</script>
+<style>
+    @font-face {
+        font-family: 'Beleren Small Caps';
+        src: url('../../resources/beleren-caps.ttf');
+    }
+    @font-face {
+        font-family: Beleren;
+        src: url('../../resources/beleren.ttf');
+    }
+    @font-face {
+        font-family: 'Gotham Narrow Black';
+        src: url('../../resources/gotham-narrow-black.otf');
+    }
+    @font-face {
+        font-family: 'Gotham Narrow Bold';
+        src: url('../../resources/gotham-narrow-bold.otf');
+    }
+    @font-face {
+        font-family: 'Gotham Narrow Medium';
+        src: url('../../resources/gotham-narrow-medium.otf');
+    }
+    body {
+        font-family: 'Open Sans', 'Helvetica', 'Arial', sans-serif;
+        overscroll-behavior: none;
+        margin: 0px;
+        background-color: #ffffff;
+    }
+    .article-container {
+        width: 80%;
+        max-width: 900px;
+        margin: 40px auto;
+        padding: 40px;
+        background-color: rgba(255, 255, 255, 0.95);
+        border: 1px solid #d5d9d9;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .article-content img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 0;
+        object-fit: contain;
+        flex: 0 1 auto;
+        min-width: 0;
+    }
+    .article-content p.image-paragraph {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        width: 80%;
+        margin: 20px auto;
+    }
+    /* Only hide BR tags that are immediately between images in a flex row */
+    .article-content p.image-paragraph img + br {
+        display: none;
+    }
+    h4 {
+        font-family: 'Open Sans', sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        text-align: right;
+        width: 80%;
+        margin: -15px auto 30px auto;
+        color: #666;
+        font-style: italic;
+    }
+    h1, h2 {
+        margin: 0;
+    }
+    h1 {
+        font-family: "Gotham Narrow Bold", Arial, serif;
+        font-size: 36px;
+        text-align: center;
+        margin-top: 20px;
+        margin-bottom: 5px;
+    }
+    h2 {
+        font-family: "Gotham Narrow Medium", Arial, serif;
+        font-size: 32px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    p {
+        line-height: 1.6;
+        font-size: 16px;
+    }
+    hr {
+        margin-top: 30px;
+        margin-bottom: 30px;
+        border: 0;
+        border-top: 1px solid #d5d9d9;
+    }
+</style>
+<body>
+    <div class="header">
+		<div class="search-grid">
+			<a onclick="window.location.href = rootPath + '/'"><img class="sg-logo" id="header-banner"></a>
+			<img class="sg-icon" id="header-search" onclick="goToSearch()">
+			<div style="position: relative; width: 100%;">
+				<input type="text" inputmode="search" placeholder="Search ..." name="search" id="search" spellcheck="false" autocomplete="off" autocorrect="off" spellcheck="false">
+				<div id="tag-dropdown" style="display: none; position: absolute; top: 100%; left: 0; width: 100%; background: white; border: 1px solid #d5d9d9; z-index: 1000; max-height: 200px; overflow-y: auto; color: black; box-shadow: 0 4px 8px rgba(0,0,0,0.1);"></div>
+			</div>
+			<a onclick="window.location.href = rootPath + '/all-sets'"><img id="header-sets" class="sg-icon">Sets</a>
+			<a id="header-articles-link" onclick="window.location.href = rootPath + '/all-articles'" style="display: none;"><img id="header-articles" class="sg-icon">Articles</a>
+			<a id="header-decks-link" onclick="window.location.href = rootPath + '/decks'" style="display: none;"><img id="header-decks" class="sg-icon">Decks</a>
+			<a onclick="window.location.href = rootPath + '/deckbuilder'"><img id="header-deckbuilder" class="sg-icon">Deckbuilder</a>
+			<a onclick="randomCard()"><img id="header-random" class="sg-icon">Random</a>
+		</div>
+	</div>
+	<script>
+		document.addEventListener("DOMContentLoaded", function () {
+			document.getElementById("header-banner").src = rootPath + "/img/banner.png";
+			document.getElementById("header-search").src = rootPath + "/img/search.png";
+			document.getElementById("header-sets").src = rootPath + "/img/sets.png";
+			document.getElementById("header-articles").src = rootPath + "/img/articles.png";
+			document.getElementById("header-decks").src = rootPath + "/img/deck.png";
+			document.getElementById("header-deckbuilder").src = rootPath + "/img/deckbuilder.png";
+			document.getElementById("header-random").src = rootPath + "/img/random.png";
+
+			// Hide Articles if none exist
+			fetch(rootPath + '/all-articles.html', { method: 'HEAD' })
+				.then(response => {
+					if (response.ok) document.getElementById('header-articles-link').style.display = 'flex';
+				}).catch(() => {});
+
+			// Hide Decks if none exist
+			fetch(rootPath + '/decks.html', { method: 'HEAD' })
+				.then(response => {
+					if (response.ok) document.getElementById('header-decks-link').style.display = 'flex';
+				}).catch(() => {});
+		});
+
+		function goToSearch() {
+			window.location.href = rootPath + "/search";
+		}
+	</script>
+    <div class="article-container">
+        <div class="article-content">
+            <h1>Custom Tags</h1>
+<p>Mechanic tags.<br />
+| field     | description                                                                               | examples                                   |<br />
+|-----------|-------------------------------------------------------------------------------------------|--------------------------------------------|<br />
+| tag       | A curated list of basic tags. The <strong>Big Three</strong> are capitalized for sorting purposes.     | <code>Highlight</code>; <code>reprint-canon</code>; <code>color-bend</code> |<br />
+| with      | Card elements, which can sometimes be searched with more granularity using another field. | <code>flavortext</code>; <code>remindertext</code>; <code>watermark</code>  |<br />
+| watermark |                                                                                           | <code>embereth</code>; <code>desparked</code>; <code>orzhov</code>          |<br />
+| frame     | Card frames, grouped by the first mechanic to use the essential shape.                    | <code>adventure</code>; <code>dfc</code>; <code>saga</code>                 |<br />
+| token     | Types, keyword abilities, and a few basic attributes of tokens the card can create.       | <code>Zombie</code>; <code>artifact</code>; <code>flying</code>             |<br />
+| counter   | Types of counter the card can create.                                                     | <code>PP</code>; <code>MM</code>; <code>keyword</code>; <code>spore</code>             |<br />
+| otag      | A curated list of generic card function tags.                                             | <code>alt-cost</code>; <code>mv1-matters</code>; <code>symmetrical</code>   |</p>
+<p>Flavor tags.<br />
+| field     | description                                                    | examples                               |<br />
+|-----------|----------------------------------------------------------------|----------------------------------------|<br />
+| plane     | The plane, canon or custom, on which the card takes place.     | <code>theros</code>; <code>primja</code>; <code>forgotten-realms</code> |<br />
+| character | Any characters referenced in the art, cardname, of flavortext. | <code>greensleeves</code>; <code>aenin</code>; <code>kaede</code>       |<br />
+| atag      | A random selection of entities and themes in the card art.     | <code>female</code>; <code>color-saturated</code>; <code>wintry</code>  |</p>
+<p>Filing tags.<br />
+| field    | description                                                      | examples                                      |<br />
+|----------|------------------------------------------------------------------|-----------------------------------------------|<br />
+| cycle    | Multi-card cycles, even if incomplete.                           | <code>horizontal-chants</code>; <code>vertical-UND-minotaurs</code> |<br />
+| mechanic | The designer of non-canon mechanics used in the card's design.   | <code>holmishire</code>; <code>herziquerzi</code>                   |<br />
+| giftee   | The user for which a card was designed. (typically <strong>SS</strong> cards) | <code>flaredirector</code>; <code>cool_beens</code>                 |</p>
+<h2>The Big Three</h2>
+<p>As this site compiles cards both from regular sets and from community events, a good chunk of the cards were subject to outside constraints—not least of which being time. As a proponent of archival records, it would feel revisionist of me to correct my past mistakes. At the same time, I didn't want readers to assume that I still stood by each and every card on my site, so these three tags were implemented:</p>
+<table>
+<thead>
+<tr>
+<th>tag</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>highlight</td>
+<td>Cards that I am especially proud of.</td>
+</tr>
+<tr>
+<td>underdark</td>
+<td>Cards that I am especially <em>not</em> proud of.</td>
+</tr>
+<tr>
+<td>workshop</td>
+<td>Cards that I want to re-tweak for future projects.</td>
+</tr>
+</tbody>
+</table>
+<p>It is notable that while most <code>Workshop</code>-tagged cards fall under <code>Underdark</code>, this is not always the case. <strong>Chortle of Selkies</strong> and <strong>Earnest Vassal</strong> are both <code>Highlight</code>-tagged. The former is but <mana-u><mana-u> away from, in my view, perfect. The latter is a solid design with quite poignant flavortext, but marred by the "basic mana" mechanic. As a counter-example, <strong>Treachery Unveiled</strong> is an <code>Underdark</code>-tagged card: as written, it behaves as nothing more than a fog, but little need change to fix this oversight.</p>
+<p class="image-paragraph"><img alt="Chortle of Selkies" src="../../articles/Custom%20Tags/" /> <img alt="Earnest Vassal" src="../../articles/Custom%20Tags/" /> <img alt="Treachery Unveiled" src="../../articles/Custom%20Tags/" /></p>
+        </div>
+    </div>
+    <script>
+        document.getElementById("search").addEventListener("keypress", function(event) {
+          if (event.key === "Enter") {
+                event.preventDefault();
+                search();
+          }
+        });
+
+        function search() {
+            const url = new URL(rootPath + '/search', window.location.href.split('?')[0].split('/').slice(0, -1).join('/') + '/');
+            url.searchParams.append('search', document.getElementById("search").value);
+            window.location.href = url.pathname + url.search;
+        }
+
+        function randomCard() {
+            fetch(rootPath + '/lists/all-cards.json')
+                .then(response => response.json())
+                .then(data => {
+                    const cards = data.cards;
+                    const random_card = cards[Math.floor(Math.random() * cards.length)];
+                    const url = new URL(rootPath + '/card', window.location.href.split('?')[0].split('/').slice(0, -1).join('/') + '/');
+                    const params = {
+                        set: random_card.set,
+                        num: random_card.number,
+                        name: random_card.card_name
+                    }
+                    for (const key in params) {
+                        url.searchParams.append(key, params[key]);
+                    }
+                    window.location.href = url.pathname + url.search;
+                }).catch(error => console.error('Error:', error));
+        }
+    </script>
+</body>
+</html>

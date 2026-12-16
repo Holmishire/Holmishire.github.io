@@ -154,53 +154,132 @@
     <div class="article-container">
         <div class="article-content">
             <h1>Custom Tags</h1>
-<p>Mechanic tags.<br />
-| field     | description                                                                               | examples                                   |<br />
-|-----------|-------------------------------------------------------------------------------------------|--------------------------------------------|<br />
-| tag       | A curated list of basic tags. The <strong>Big Three</strong> are capitalized for sorting purposes.     | <code>Highlight</code>; <code>reprint-canon</code>; <code>color-bend</code> |<br />
-| with      | Card elements, which can sometimes be searched with more granularity using another field. | <code>flavortext</code>; <code>remindertext</code>; <code>watermark</code>  |<br />
-| watermark |                                                                                           | <code>embereth</code>; <code>desparked</code>; <code>orzhov</code>          |<br />
-| frame     | Card frames, grouped by the first mechanic to use the essential shape.                    | <code>adventure</code>; <code>dfc</code>; <code>saga</code>                 |<br />
-| token     | Types, keyword abilities, and a few basic attributes of tokens the card can create.       | <code>Zombie</code>; <code>artifact</code>; <code>flying</code>             |<br />
-| counter   | Types of counter the card can create.                                                     | <code>PP</code>; <code>MM</code>; <code>keyword</code>; <code>spore</code>             |<br />
-| otag      | A curated list of generic card function tags.                                             | <code>alt-cost</code>; <code>mv1-matters</code>; <code>symmetrical</code>   |</p>
-<p>Flavor tags.<br />
-| field     | description                                                    | examples                               |<br />
-|-----------|----------------------------------------------------------------|----------------------------------------|<br />
-| plane     | The plane, canon or custom, on which the card takes place.     | <code>theros</code>; <code>primja</code>; <code>forgotten-realms</code> |<br />
-| character | Any characters referenced in the art, cardname, of flavortext. | <code>greensleeves</code>; <code>aenin</code>; <code>kaede</code>       |<br />
-| atag      | A random selection of entities and themes in the card art.     | <code>female</code>; <code>color-saturated</code>; <code>wintry</code>  |</p>
-<p>Filing tags.<br />
-| field    | description                                                      | examples                                      |<br />
-|----------|------------------------------------------------------------------|-----------------------------------------------|<br />
-| cycle    | Multi-card cycles, even if incomplete.                           | <code>horizontal-chants</code>; <code>vertical-UND-minotaurs</code> |<br />
-| mechanic | The designer of non-canon mechanics used in the card's design.   | <code>holmishire</code>; <code>herziquerzi</code>                   |<br />
-| giftee   | The user for which a card was designed. (typically <strong>SS</strong> cards) | <code>flaredirector</code>; <code>cool_beens</code>                 |</p>
-<h2>The Big Three</h2>
-<p>As this site compiles cards both from regular sets and from community events, a good chunk of the cards were subject to outside constraints—not least of which being time. As a proponent of archival records, it would feel revisionist of me to correct my past mistakes. At the same time, I didn't want readers to assume that I still stood by each and every card on my site, so these three tags were implemented:</p>
+<p>Mechanic tags.</p>
 <table>
 <thead>
 <tr>
-<th>tag</th>
+<th>field</th>
 <th>description</th>
+<th>examples</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>highlight</td>
-<td>Cards that I am especially proud of.</td>
+<td>tag</td>
+<td>A curated list of basic tags. The <a href="#big3"><strong>Big Three</strong></a> are capitalized for sorting purposes.</td>
+<td><code>Highlight</code>; <code>reprint-canon</code>; <code>color-bend</code></td>
 </tr>
 <tr>
-<td>underdark</td>
-<td>Cards that I am especially <em>not</em> proud of.</td>
+<td>with</td>
+<td>Card elements, which can sometimes be searched with more granularity using another field.</td>
+<td><code>flavortext</code>; <code>remindertext</code>; <code>watermark</code></td>
 </tr>
 <tr>
-<td>workshop</td>
-<td>Cards that I want to re-tweak for future projects.</td>
+<td>watermark</td>
+<td></td>
+<td><code>embereth</code>; <code>desparked</code>; <code>orzhov</code></td>
+</tr>
+<tr>
+<td>frame</td>
+<td>Card frames, grouped by the first mechanic to use the essential shape.</td>
+<td><code>adventure</code>; <code>dfc</code>; <code>saga</code></td>
+</tr>
+<tr>
+<td>token</td>
+<td>Types, keyword abilities, and a few basic attributes of tokens the card can create.</td>
+<td><code>Zombie</code>; <code>artifact</code>; <code>flying</code></td>
+</tr>
+<tr>
+<td>counter</td>
+<td>Types of counter the card can create.</td>
+<td><code>PP</code>; <code>MM</code>; <code>keyword</code>; <code>spore</code></td>
+</tr>
+<tr>
+<td>otag</td>
+<td>A curated list of generic card function tags.</td>
+<td><code>alt-cost</code>; <code>mv1-matters</code>; <code>symmetrical</code></td>
 </tr>
 </tbody>
 </table>
-<p>It is notable that while most <code>Workshop</code>-tagged cards fall under <code>Underdark</code>, this is not always the case. <strong>Chortle of Selkies</strong> and <strong>Earnest Vassal</strong> are both <code>Highlight</code>-tagged. The former is but <mana-u><mana-u> away from, in my view, perfect. The latter is a solid design with quite poignant flavortext, but marred by the "basic mana" mechanic. As a counter-example, <strong>Treachery Unveiled</strong> is an <code>Underdark</code>-tagged card: as written, it behaves as nothing more than a fog, but little need change to fix this oversight.</p>
+<p>Flavor tags.</p>
+<table>
+<thead>
+<tr>
+<th>field</th>
+<th>description</th>
+<th>examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>plane</td>
+<td>The plane, canon or custom, on which the card takes place.</td>
+<td><code>theros</code>; <code>primja</code>; <code>forgotten-realms</code></td>
+</tr>
+<tr>
+<td>character</td>
+<td>Any characters referenced in the art, cardname, of flavortext.</td>
+<td><code>greensleeves</code>; <code>aenin</code>; <code>kaede</code></td>
+</tr>
+<tr>
+<td>atag</td>
+<td>A random selection of entities and themes in the card art.</td>
+<td><code>female</code>; <code>color-saturated</code>; <code>wintry</code></td>
+</tr>
+</tbody>
+</table>
+<p>Filing tags.</p>
+<table>
+<thead>
+<tr>
+<th>field</th>
+<th>description</th>
+<th>examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cycle</td>
+<td>Multi-card cycles, even if incomplete.</td>
+<td><code>horizontal-chants</code>; <code>vertical-UND-minotaurs</code></td>
+</tr>
+<tr>
+<td>mechanic</td>
+<td>The designer of non-canon mechanics used in the card's design.</td>
+<td><code>holmishire</code>; <code>herziquerzi</code></td>
+</tr>
+<tr>
+<td>giftee</td>
+<td>The user for which a card was designed. (typically <strong>SS</strong> cards)</td>
+<td><code>flaredirector</code>; <code>cool_beens</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="big3">The Big Three</h2>
+<p>As this site compiles cards both from regular sets and from community events, a good chunk of the cards were subject to outside constraints—not least of which being time. As a proponent of archival records, it would feel revisionist of me to correct my past mistakes. At the same time, I didn't want readers to assume that I still stood by each and every card on my site, so these three tags were implemented:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">tag</th>
+<th style="text-align: left;">description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">highlight</td>
+<td style="text-align: left;">Cards that I am especially proud of.</td>
+</tr>
+<tr>
+<td style="text-align: left;">underdark</td>
+<td style="text-align: left;">Cards that I am especially <em>not</em> proud of.</td>
+</tr>
+<tr>
+<td style="text-align: left;">workshop</td>
+<td style="text-align: left;">Cards that I want to re-tweak for future projects.</td>
+</tr>
+</tbody>
+</table>
+<p>It is notable that while most ==<code>Workshop</code>==-tagged cards fall under <code>Underdark</code>, this is not always the case. <strong>Chortle of Selkies</strong> and <strong>Earnest Vassal</strong> are both ==Highlight==-tagged. The former is but <mana-u><mana-u> away from, in my view, perfect. The latter is a solid design with quite poignant flavortext, but marred by the "basic mana" mechanic. As a counter-example, <strong>Treachery Unveiled</strong> is an <mark><code>Underdark</code>-tagged</mark> card: as written, it behaves as nothing more than a fog, but little need change to fix this oversight.</p>
 <p class="image-paragraph"><img alt="Chortle of Selkies" src="../../articles/Custom%20Tags/" /> <img alt="Earnest Vassal" src="../../articles/Custom%20Tags/" /> <img alt="Treachery Unveiled" src="../../articles/Custom%20Tags/" /></p>
         </div>
     </div>

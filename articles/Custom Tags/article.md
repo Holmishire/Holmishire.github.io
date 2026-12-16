@@ -34,10 +34,10 @@ As this site compiles cards both from regular sets and from community events, a 
 
 | tag       | description                                        |
 |:----------|:---------------------------------------------------|
-| highlight | Cards that I am especially proud of.               |
-| underdark | Cards that I am especially _not_ proud of.         |
-| workshop  | Cards that I want to re-tweak for future projects. |
+| highlight | 	Cards that I am especially proud of.               |
+| underdark | &emsp; Cards that I am especially _not_ proud of.         |
+| workshop  | &nbsp; Cards that I want to re-tweak for future projects. |
 
-It is notable that while most <mark style="color:silver">`Workshop`</mark>-tagged cards fall under <mark style="color:silver">`Underdark`</mark>, this is not always the case. **Chortle of Selkies** and **Earnest Vassal** are both <mark style="color:silver">`Highlight`</mark>-tagged. The former is but <mana-u><mana-u> away from, in my view, perfect. The latter is a solid design with quite poignant flavortext, but marred by the "basic mana" mechanic. As a counter-example, **Treachery Unveiled** is an <mark style="color:silver">`Underdark`</mark>-tagged card: as written, it behaves as nothing more than a fog, but little need change to fix this oversight.
+It is notable that while most <mark style="background-color:silver">`Workshop`</mark>-tagged cards fall under <mark style="background-color:silver">`Underdark`</mark>, this is not always the case. **Chortle of Selkies** and **Earnest Vassal** are both <mark style="background-color:silver">`Highlight`</mark>-tagged. The former is but <mana-u><mana-u> away from, in my view, perfect. The latter is a solid design with quite poignant flavortext, but marred by the "basic mana" mechanic. As a counter-example, **Treachery Unveiled** is an <mark style="background-color:silver">`Underdark`</mark>-tagged card: as written, it behaves as nothing more than a fog, but little need change to fix this oversight.
 
 ![Chortle of Selkies]() ![Earnest Vassal]() ![Treachery Unveiled]()

@@ -1,9 +1,10 @@
 # Custom Tags
 
 Mechanic tags.
+
 | field     | description                                                                               | examples                                   |
 |-----------|-------------------------------------------------------------------------------------------|--------------------------------------------|
-| tag       | A curated list of basic tags. The **Big Three** are capitalized for sorting purposes.     | `Highlight`; `reprint-canon`; `color-bend` |
+| tag       | A curated list of basic tags. The [**Big Three**](#big3) are capitalized for sorting purposes.     | `Highlight`; `reprint-canon`; `color-bend` |
 | with      | Card elements, which can sometimes be searched with more granularity using another field. | `flavortext`; `remindertext`; `watermark`  |
 | watermark |                                                                                           | `embereth`; `desparked`; `orzhov`          |
 | frame     | Card frames, grouped by the first mechanic to use the essential shape.                    | `adventure`; `dfc`; `saga`                 |
@@ -12,6 +13,7 @@ Mechanic tags.
 | otag      | A curated list of generic card function tags.                                             | `alt-cost`; `mv1-matters`; `symmetrical`   |
 
 Flavor tags.
+
 | field     | description                                                    | examples                               |
 |-----------|----------------------------------------------------------------|----------------------------------------|
 | plane     | The plane, canon or custom, on which the card takes place.     | `theros`; `primja`; `forgotten-realms` |
@@ -19,22 +21,23 @@ Flavor tags.
 | atag      | A random selection of entities and themes in the card art.     | `female`; `color-saturated`; `wintry`  |
 
 Filing tags.
+
 | field    | description                                                      | examples                                      |
 |----------|------------------------------------------------------------------|-----------------------------------------------|
 | cycle    | Multi-card cycles, even if incomplete.                           | `horizontal-chants`; `vertical-UND-minotaurs` |
 | mechanic | The designer of non-canon mechanics used in the card's design.   | `holmishire`; `herziquerzi`                   |
 | giftee   | The user for which a card was designed. (typically **SS** cards) | `flaredirector`; `cool_beens`                 |
 
-##The Big Three
+##The Big Three {#big3}
 
 As this site compiles cards both from regular sets and from community events, a good chunk of the cards were subject to outside constraints—not least of which being time. As a proponent of archival records, it would feel revisionist of me to correct my past mistakes. At the same time, I didn't want readers to assume that I still stood by each and every card on my site, so these three tags were implemented:
 
 | tag       | description                                        |
-|-----------|----------------------------------------------------|
+|:----------|:---------------------------------------------------|
 | highlight | Cards that I am especially proud of.               |
 | underdark | Cards that I am especially _not_ proud of.         |
 | workshop  | Cards that I want to re-tweak for future projects. |
 
-It is notable that while most `Workshop`-tagged cards fall under `Underdark`, this is not always the case. **Chortle of Selkies** and **Earnest Vassal** are both `Highlight`-tagged. The former is but <mana-u><mana-u> away from, in my view, perfect. The latter is a solid design with quite poignant flavortext, but marred by the "basic mana" mechanic. As a counter-example, **Treachery Unveiled** is an `Underdark`-tagged card: as written, it behaves as nothing more than a fog, but little need change to fix this oversight.
+It is notable that while most ==`Workshop`==-tagged cards fall under `Underdark`, this is not always the case. **Chortle of Selkies** and **Earnest Vassal** are both ==Highlight==-tagged. The former is but <mana-u><mana-u> away from, in my view, perfect. The latter is a solid design with quite poignant flavortext, but marred by the "basic mana" mechanic. As a counter-example, **Treachery Unveiled** is an <mark>`Underdark`-tagged</mark> card: as written, it behaves as nothing more than a fog, but little need change to fix this oversight.
 
 ![Chortle of Selkies]() ![Earnest Vassal]() ![Treachery Unveiled]()

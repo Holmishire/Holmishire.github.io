@@ -156,11 +156,11 @@
             <style>
     code { background-color: lavender; color: maroon; }
     table { margin-left: auto; margin-right: auto; background-color: ghostwhite; }
-    th { text-indent: 20px; }
-    td { text-indent: 20px; }
+    th { padding-left: 20px; }
+    td { padding-left: 20px; }
 </style>
 
-<h1>Custom Tags</h1>
+<h1>CUSTOM TAGS</h1>
 <p>Mechanic tags.</p>
 <table>
 <thead>
@@ -173,7 +173,7 @@
 <tbody>
 <tr>
 <td style="text-align: left;"><code>tag</code></td>
-<td style="text-align: left;">Curated basic tags. Includes the <a href="#big3"><strong>Big Three</strong></a>.</td>
+<td style="text-align: left;">Curated basic tags. Includes <a href="#big3">the Big Three</a>.</td>
 <td style="text-align: left;"><code>Highlight</code>; <code>reprint-canon</code>; <code>color-bend</code></td>
 </tr>
 <tr>
@@ -183,23 +183,23 @@
 </tr>
 <tr>
 <td style="text-align: left;"><code>watermark</code></td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">Watermarks.</td>
 <td style="text-align: left;"><code>embereth</code>; <code>desparked</code>; <code>orzhov</code></td>
 </tr>
 <tr>
 <td style="text-align: left;"><code>frame</code></td>
 <td style="text-align: left;">Card frames, grouped by pioneering mechanic.</td>
-<td style="text-align: left;"><code>adventure</code>; <code>dfc</code>; <code>saga</code></td>
+<td style="text-align: left;"><code>adventure</code>; <code>dfc</code>; <code>saga</code>; <code>promo</code></td>
 </tr>
 <tr>
 <td style="text-align: left;"><code>token</code></td>
 <td style="text-align: left;">Types, keywords, &amp; other attributes of created tokens.</td>
-<td style="text-align: left;"><code>Zombie</code>; <code>artifact</code>; <code>flying</code></td>
+<td style="text-align: left;"><code>Zombie</code>; <code>artifact</code>; <code>flying</code>; <code>can't-block</code></td>
 </tr>
 <tr>
 <td style="text-align: left;"><code>counter</code></td>
-<td style="text-align: left;">Types of generated counters.</td>
-<td style="text-align: left;"><code>PP</code>; <code>MM</code>; <code>keyword</code>; <code>spore</code></td>
+<td style="text-align: left;">Names &amp; categories of created counters.</td>
+<td style="text-align: left;"><code>PP</code>; <code>MM</code>; <code>keyword</code>; <code>lifelink</code>; <code>spore</code></td>
 </tr>
 <tr>
 <td style="text-align: left;"><code>otag</code></td>
@@ -264,7 +264,7 @@
 </table>
 <hr />
 <h2 id="big3">The Big Three</h2>
-<p>As this site compiles cards both from regular sets and from community events, a good chunk of the cards were subject to outside constraints—not least of which being time. As a proponent of archival records, it would feel revisionist of me to correct my past mistakes. At the same time, I didn't want readers to assume that I still stood by each and every card on my site, so these three tags were implemented:</p>
+<p>As this site compiles cards both from regular sets and from community events, a good chunk of the designs were subject to outside constraints—not least of which being time. As a proponent of archival records, it would feel revisionist of me to erase my past mistakes. At the same time, I don't want readers to assume that I still stand by each and every card on my site, so these three tags are implemented:</p>
 <table>
 <thead>
 <tr>
@@ -287,8 +287,106 @@
 </tr>
 </tbody>
 </table>
-<p>It is notable that while most <code>Workshop</code>-tagged cards fall under <code>Underdark</code>, this is not always the case. <strong>Chortle of Selkies</strong> and <strong>Earnest Vassal</strong> are both <code>Highlight</code>-tagged. The former is but <mana-u><mana-u> away from, in my view, perfect. The latter is a solid design with quite poignant flavortext, but marred by the "basic mana" mechanic. As a counter-example, <strong>Treachery Unveiled</strong> is an <code>Underdark</code>-tagged card: as written, it behaves as nothing more than a fog, but little need change to fix this oversight.</p>
-<p class="image-paragraph"><img alt="Chortle of Selkies" src="../../articles/Custom%20Tags/" /> <img alt="Earnest Vassal" src="../../articles/Custom%20Tags/" /> <img alt="Treachery Unveiled" src="../../articles/Custom%20Tags/" /></p>
+<p>It is notable that while most <code>Workshop</code>-tagged cards fall under <code>Underdark</code>, this is not always the case. <strong>Chortle of Selkies</strong> and <strong>Earnest Vassal</strong> are both <code>Highlight</code>-tagged. The former is but <mana-u><mana-u> away from, in my view, perfection. The latter is a solid design with poignant flavortext, but marred by the "basic mana" mechanic. As a counter-example, <strong>Treachery Unveiled</strong> is an <code>Underdark</code>-tagged card: as written, it behaves merely as a fog, but little need change to fix this oversight.</p>
+<p class="image-paragraph"><img alt="Chortle of Selkies" src="https://holmishire.github.io/sets/SV-files/img/26.png" /> <img alt="Earnest Vassal" src="https://holmishire.github.io/sets/SS-files/img/11.jpg" /> <img alt="Treachery Unveiled" src="https://holmishire.github.io/sets/CC-files/img/4.png" /></p>
+<h2>otag</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">tag</th>
+<th style="text-align: center;"></th>
+<th style="text-align: left;">type</th>
+<th style="text-align: left;">description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>alt-cost</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">function</td>
+<td style="text-align: left;"><code>alternative cost</code>, <code>additional cost</code>,<br><code>mana-spent-matters</code>, <code>renew</code>, MDFCs, etc</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>banish</code></td>
+<td style="text-align: center;">[ ]</td>
+<td style="text-align: left;">role</td>
+<td style="text-align: left;"><code>banish</code>, <code>haven</code> &amp; <code>purgatory</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>body</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">role</td>
+<td style="text-align: left;">Results in a creature that can engage in combat.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>body-conditional</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">role</td>
+<td style="text-align: left;">Results in a creature, sometimes.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>evasion</code></td>
+<td style="text-align: center;">[ ]</td>
+<td style="text-align: left;">role</td>
+<td style="text-align: left;"><code>evasion</code> &amp; <code>gives evasion</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>fog</code></td>
+<td style="text-align: center;">[ ]</td>
+<td style="text-align: left;">role</td>
+<td style="text-align: left;"><code>fog</code>, <code>pseudo-fog</code>, &amp; <code>mass-shrink</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>hate</code>-[effect]</td>
+<td style="text-align: center;">[x]</td>
+<td style="text-align: left;">function</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>holmwalker</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">shape</td>
+<td style="text-align: left;">Creatures that become planeswalkers w/o flipping.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>indefinite-effect</code></td>
+<td style="text-align: center;">[x]</td>
+<td style="text-align: left;">function</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>mv1-matters</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">theme</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>noncanon-creature-type</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">function</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>removal</code></td>
+<td style="text-align: center;">[x]</td>
+<td style="text-align: left;">role</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>symmetrical</code></td>
+<td style="text-align: center;">[x]</td>
+<td style="text-align: left;">function</td>
+<td style="text-align: left;">Effects that affect all players equally.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>typal-coupling</code></td>
+<td style="text-align: center;">[x]</td>
+<td style="text-align: left;">function</td>
+<td style="text-align: left;">Effects that care about multiple subtypes.</td>
+</tr>
+</tbody>
+</table>
+<h2>atag</h2>
         </div>
     </div>
     <script>

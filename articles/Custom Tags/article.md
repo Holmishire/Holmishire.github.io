@@ -51,12 +51,14 @@ It is notable that while most `Workshop`-tagged cards fall under `Underdark`, th
 
 ![Chortle of Selkies](https://holmishire.github.io/sets/SV-files/img/26.png) ![Earnest Vassal](https://holmishire.github.io/sets/SS-files/img/11.jpg) ![Treachery Unveiled](https://holmishire.github.io/sets/CC-files/img/4.png)
 
+---
+
 ## otag
 
-| tag                      |     | type     | description                                                                         |
+| tag                      |    | type     | description                                                                    |
 |:-------------------------|----|:---------|:-------------------------------------------------------------------------------|
 | `alt-cost`               |    | function | `alternative cost`, `additional cost`,<br>`mana-spent-matters`, `renew`, MDFCs |
-| `hate`-[effect]          | ☑ | function | |
+| `hate-`[effect]          | ☑ | function | |
 | `indefinite-effect`      | ☑ | function | |
 | `noncanon-creature-type` |    | function | |
 | `symmetrical`            | ☑ | function | Effects that affect all players equally. |
@@ -70,19 +72,21 @@ It is notable that while most `Workshop`-tagged cards fall under `Underdark`, th
 | `holmwalker`             |    | shape    | Creatures that become planeswalkers w/o flipping. |
 | `mv1-matters`            |    | theme    | |
 
+---
+
 ## atag
 
 | tag                            |   | type    | description                                               |
 |:-------------------------------|:-:|:--------|:----------------------------------------------------------|
-| `abstract-background`          | ☑ | element |                                                           |
-| `color`                        |   | colour  | Art's colour matches card's color.                        |
-| `color-highlight`              |   | colour  | `color`, but as a splash                                  |
-| `color-saturated`              |   | colour  | `color`, but as the whole palette                         |
-| `color-artifact`               |   | colour  | Art's colour matches artifact frame.                      |
-| `color-gold`                   |   | colour  | Art's colour matches gold frame.                          |
-| `color-`[W/U/B/R/G]`-`[colour] |   | colour  | Secondary colours associated with a color.                |
-| `offcolor`                     |   | colour  | Art's colour matches faction's or mechanic's other color. |
-| `offcolor-highlight`           |   | colour  | `offcolor`, but as a splash                               |
+| `abstract-background`          | ☑ | element | |
+| `color`                        |   | colour  | Art's colour matches card's color. |
+| `color-highlight`              |   | colour  | `color`, but as a splash. |
+| `color-saturated`              |   | colour  | `color`, but as the whole palette. 
+| `color-artifact`               |   | colour  | Art's colour matches artifact frame. |
+| `color-gold`                   |   | colour  | Art's colour matches gold frame. |
+| `color-`[W/U/B/R/G]`-`[colour] |   | colour  | Secondary colours associated with a color. |
+| `offcolor`                     |   | colour  | Art's colour matches other color, with cause. |
+| `offcolor-highlight`           |   | colour  | `offcolor`, but as a splash.                               |
 | `offcolor-highlight-rarity`    |   | colour  | Intentional splash of rarity's colour in art.             |
 | `modern`, `futuristic`         |   | theme   |                                                           |
 | `oriental`                     |   | theme   |                                                           |
@@ -97,7 +101,7 @@ It is notable that while most `Workshop`-tagged cards fall under `Underdark`, th
 
 ### Color & Colour
 
-The "colour" section is a bit of a pain, but it has some value to me. The general idea is that every color of Magic has its colour palette, and _generally_ the art of a card should align with that palette. As examples, lets take a look at three <mana-w> cards: **Gone Astray** for `color`; **Megni's Fervent Plea** for `color-highlight`; and **Harvest Sentinel** for `color-saturated`. All three prominently feature <mana-w>'s colour palette, but to different extents.
+The "colour" section is a bit of a pain, but it has some value to me. The general idea is that every color of Magic has its colour palette, and _generally_ the art of a card should align with that palette. As examples, lets take a look at three <mana-w> cards: **Gone Astray** for `color`; **Megni's Fervent Plea** for `color-highlight`; and **Harvest Sentinel** for `color-saturated`. All three prominently feature <mana-w>'s colour palette, but to different extents. _(Note: Yellow is a secondary colour for <mana-w>.)
 
 ![Gone Astray](https://holmishire.github.io/sets/EX-files/img/11.png) ![Megni's Fervent Plea](https://holmishire.github.io/sets/CC-files/img/17.png) ![Harvest Sentinel](https://holmishire.github.io/sets/SS-files/img/12.jpg)
 

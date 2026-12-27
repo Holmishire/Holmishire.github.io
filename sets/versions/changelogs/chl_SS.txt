@@ -1,4 +1,77 @@
-﻿VERSION 9 CHANGELOG
+﻿VERSION 10 CHANGELOG
+====================
+
+Rust-Wrought Excavator added.
+Fox of the Ashen Plain added.
+Fathomless Emissary added.
+
+
+Day's End Rest
+
+Gracious Mycologist
+
+Kin & Kiln
+
+Husk of Cinder
+
+Autumnal Vale
+
+Delving Nixie
+
+Soldier Devout
+
+Motley Wayfinder
+
+Scarwood Pilferer
+
+WITCHING
+
+Lift the Veil
+
+Pumpkin Farmers
+
+Audana
+
+Manamorphose
+
+Tobi's Heart-Splinter
+
+Take Another Breath
+
+Gentle Jackalope
+
+Wicker Witch of the Woods
+
+Dowsing Spaewife
+
+Kiln-vested Vanguard
+
+Simul, the Veil-Cursed
+
+Back
+
+Ouphe
+
+Clow Cards, Reclaimed
+
+Coffee Medium
+
+Record Spill
+
+Familiar's Friend
+
+Speeding Ticket
+
+Kaede, Dayspring Snoop
+
+Lorelei No Longer
+
+Cat
+
+Chase the Blinding Sun
+
+
+VERSION 9 CHANGELOG
 ====================
 
 

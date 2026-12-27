@@ -99,7 +99,7 @@ It is notable that while most `Workshop`-tagged cards fall under `Underdark`, th
 
 The "colour" section is a bit of a pain, but it has some value to me. The general idea is that every color of Magic has its colour palette, and _generally_ the art of a card should align with that palette. As examples, lets take a look at three <mana-w> cards: **Gone Astray** for `color`; **Megni's Fervent Plea** for `color-highlight`; and **Harvest Sentinel** for `color-saturated`. All three prominently feature <mana-w>'s colour palette, but to different extents.
 
-![Gone Astray](https://holmishire.github.io/sets/EX-files/img/11.png) ![Megni's Fervent Plea](https://holmishire.github.io/sets/CC-files/img/17.png) ![Harvest Sentinel](https://holmishire.github.io/sets/CC-files/img/4.png)
+![Gone Astray](https://holmishire.github.io/sets/EX-files/img/11.png) ![Megni's Fervent Plea](https://holmishire.github.io/sets/CC-files/img/17.png) ![Harvest Sentinel](https://holmishire.github.io/sets/SS-files/img/12.jpg)
 
 Some colors benefit from palette diversity—in particular, <mana-w> and <mana-b>. As shades, they often rely on accents of other colours. Here are **Blackwings' Blessing** with `color-B-pink`; **Crack in the Archives** with `color-B-yellow`; and **Knight of the Ebon Hand** with `color-B-white`.
 
